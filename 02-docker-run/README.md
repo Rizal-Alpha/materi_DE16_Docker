@@ -48,8 +48,8 @@ docker run -d -p 9111:80 --name simpleweb yeasy/simple-web
 
 docker exec -it simpleweb /bin/bash
 # di dalam container:
-ls /code
-cat /code/index.py
+ls /opt/simple-web
+cat /opt/simple-web/index.py
 exit
 ```
 </details>
