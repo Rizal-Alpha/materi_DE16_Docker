@@ -1,6 +1,7 @@
 # 04 (v2) — Docker Compose: App + Postgres + Redis
 
 Tujuan: latihan skenario yang lebih realistis — satu aplikasi Flask yang bergantung pada database (Postgres) dan cache (Redis), semua diorkestrasi lewat satu `docker-compose.yaml`.
+Jika PostgreSQL atau MySQL adalah lemari arsip permanen (menyimpan data di hard disk agar aman selamanya), maka Redis adalah meja kerja cepat (menyimpan data sementara di RAM agar bisa diambil dalam hitungan milidetik)
 
 File di folder ini:
 

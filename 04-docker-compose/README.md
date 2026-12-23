@@ -4,7 +4,7 @@ Docker Compose dipakai untuk menjalankan **beberapa container sekaligus** (multi
 
 Latihan dibagi 2 skenario, kerjakan berurutan:
 
-1. **[v1](v1/)** — dua service dari aplikasi yang sama, satu di-`build` dari Dockerfile, satu lagi pakai `image` jadi. Fokus: memahami struktur dasar `docker-compose.yaml`.
+1. **[v1](v1/)** — dua service dari aplikasi yang sama, satu di-`build` dari Dockerfile, satu lagi pakai `image` jadi. Fokus: memahami struktur dasar `docker-compose.yaml`. Jadi gini, yg satu lagi tuh pakai image yg sudah jadi dari => materi sebelumnya      "03-docker-containerization", dimana disana.. image 'docker-app' masih ada, yg dihapus cuma container my-app
 2. **[v2](v2/)** — satu aplikasi Flask yang bergantung pada Postgres dan Redis. Fokus: `depends_on`, `volumes`, environment variable antar-service, dan koneksi antar-container lewat nama service.
 
 Basic command yang akan dipakai di kedua skenario:

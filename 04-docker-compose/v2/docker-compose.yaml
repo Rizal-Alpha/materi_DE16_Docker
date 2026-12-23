@@ -7,14 +7,14 @@ services:
     depends_on:
       - db
       - redis
-    environment:
+    environment: #ini best practice-nya tidak boleh seperti ini karena credential, harus pakai .env
       - FLASK_ENV=development
       - DATABASE_URL=postgresql://postgres:password@db:5432/mydb
       - REDIS_URL=redis://redis:6379/0
 
   db:
     image: postgres:13
-    environment:
+    environment: #ini best practice-nya tidak boleh seperti ini karena credential, harus pakai .env
       POSTGRES_DB: mydb
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: password

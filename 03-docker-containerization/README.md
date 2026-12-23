@@ -36,7 +36,8 @@ docker images
 
 ```bash
 docker run -d --name my-app -e CUSTOM_NAME=InsertNameHere -p 9100:8080 docker-app
-# buka http://localhost:9100
+# lalu cek, buka http://localhost:9100
+# ini buat checking 'dari jendela' apa yg salah dgn container kita (my-app), krna klo pakai:  docker exec -it simpleweb /bin/bash  adalah buat masuk ke rumahnya,  tapi logs ini juga sudah kadang dilakukan, apalagi sudah ada AI yg bisa bantu checking, atau generate biar nda salah ketik yg makan "waktu buat checking", ingat.. di sini otak kita adalah 'problem-solver' dan 'architecture' dan 'inisiator' jd FOKUS  
 docker logs my-app
 ```
 </details>
@@ -53,8 +54,8 @@ docker logs my-app
 
 ```bash
 docker stop my-app && docker rm my-app
-docker build -t docker-app:v2 .
-docker run -d --name my-app-v2 -p 9100:8080 docker-app:v2
+docker build -t docker-app:v2 .   # tag versi  v2  seperti penanda/tag di github
+docker run -d --name my-app-v2 -p 9100:8080 docker-app:v2  #perintah soal beda dgn diatas, jangan ubah  CUSTOM_NAME, itu sebabnya nilainya adalah setelah koma => docker_app => Hello, docker-app!
 ```
 </details>
 

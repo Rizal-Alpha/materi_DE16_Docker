@@ -1,5 +1,6 @@
 version: '3.8'
 services:
+# dua service dari aplikasi yang sama, satu di-build dari Dockerfile, satu lagi pakai image jadi dari materi 03 sebelumnya
   my-app-dockerfile:
     build:
       context: .
